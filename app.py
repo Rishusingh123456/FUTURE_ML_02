@@ -3,6 +3,8 @@ import streamlit as st
 import pickle
 import re
 import matplotlib.pyplot as plt
+import nltk
+nltk.download('stopwords')
 from nltk.corpus import stopwords
 df=pd.read_csv("customer_support_tickets.csv")
 # Load stopwords
